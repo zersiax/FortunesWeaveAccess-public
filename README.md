@@ -148,6 +148,16 @@ A lever or other device that has been used says “Already used” and moves to 
 
 To open a chest, move a unit with a chest key next to it and choose **Chest** from its actions. Some enemies drop chest keys when defeated. With the cursor on a chest you hear “Unopened. 6, 12. Chest.”
 
+### Escape squares and squares to defend
+
+Some battles are won by leaving the map, and some are lost when an enemy reaches a certain square. The game marks these squares on the ground. The mod reads where they are when the map opens, and again when they appear or change partway through a battle: “Escape squares: 4 squares from 22, 3; 26, 3.” Squares that touch are one group, given by its first square.
+
+- **Control+Page Down** offers “Escape square” and “Square to defend” as kinds of their own, before all others. **Page Down** then steps through them, nearest first: “Escape square, 1 of 2. 26, 3. 6 tiles away.”
+- **End** reads where they all are.
+- With the cursor on one, you hear “Escape square” or “Square to defend” after the terrain and unit. If only some units may leave from it, you hear which: “Only for Lilia.”
+
+To leave, move a unit onto an escape square and choose **Escape** from its actions. Escape squares can also be the enemy’s goal, such as a thief getting away with cargo. Press **Enter** on an empty tile to hear the victory and defeat conditions, which tell you who is meant to reach them.
+
 ### Third armies, staggering blows and unit icons
 
 Some battles have a **third army**, which fights both you and the enemy and has a phase of its own. Golden mummies, which give Bullion, and silver mummies, which give extra Exp, usually belong to one. They may flee, so go after them early. **N** lists the third army together with the enemies. With the cursor on one of its units you hear “Third army” where you would otherwise hear “Enemy” or “Ally.”
@@ -202,6 +212,18 @@ Enemies that turn up in any other way are announced as “New on the map”. To 
 To travel, put the cursor on your party and press **Enter**. Enter anywhere else opens the World Map Menu. **Q** returns the cursor to your party from anywhere on the map, and the world map reminds you of this until the cursor first reaches the party. On the party you hear “Party here,” and **Shift+G** reads the party's name, total HP, magic left and average level. After **Enter** you hear the party's location and how many stops it can reach this turn. Move the cursor with **W**, **A**, **S** and **D**. Each stop is announced as the cursor reaches it, with whether the party can reach it this turn. **Page Down** jumps the cursor to the next reachable stop and **Page Up** to the previous one; each is read with its direction from the party. Named places come first. Road points and junctions use the nearest active named place as a reference.
 
 Press **End** during destination selection for directions from the cursor to your travel goal, or to the quest destination when you have not chosen a goal: the main quest, unless you last reviewed another quest. When destination selection opens, you hear which of the two **End** leads to. The goal stays through later turns, even if you leave the world map, until your party reaches it and you hear “Travel goal” with its name and “reached”. You hear where the goal or quest lies on screen and whether the party can reach it this turn. If it can't, you also hear the farthest stop it can reach toward it. Next come the road's length from the party, the next stop on the road and its direction, then the stops after it. For example: “Quest destination Niraga Mine, left. Reachable this turn. Road from the party: 4 stops. Next stop Alcineus Span, left, then Sunlit Pass and Granada Fort Ruins.” When the road is closed, you hear where instead, as in the destination list: “No open road: closed at Enceladus Bridge,” or “No open road: not open past Elissa Pass, toward Kavala Stronghold.” When a shorter road is closed but a longer one is open, the directions follow the open road and then say where the shorter one is closed. **End** leaves the cursor where it is, so move it yourself and press **End** again for the next leg. On the destination, **End** says “Cursor here,” and “Enter to move” when the party can reach it. To follow a quest other than the main one, review it with **Control+Page Down** and **Page Down** before selecting the party, which makes it your goal. After a jump with **Page Down**, listen for “Enter to move” once the game has prepared the route. **Enter** commits the move. At the arrival menu, **Keep Moving** starts a fresh selection from the new party position with the game's updated range. In short, to head for the main quest: **Q**, **Enter**, then **End** and follow the directions with **W**, **A**, **S** and **D**, and press **Enter** on the destination. To head somewhere else, such as the location of a side quest: review it with **Control+Page Down** and **Page Down**, or press **C**, highlight the place and press **Enter**; then **Q**, **Enter** and **End**. The game's quest list names each quest's location.
+
+## Adventure Journal and calendar
+
+Press **R** while exploring or on the world map to open the Adventure Journal. **Q** and **E** change its tabs, **Escape** closes it, and each tab reads its name and what it is for when you open it. New tabs appear as the story goes on.
+
+- **Adventure Guide** holds advice on what to do next, in two columns: one for Dagsion and one for the world map. **1** and **2** move through a column, and **3** and **4** change columns. Each card reads its title, its place in the column, how strongly it is recommended, from one to three stars, and what it improves, such as “Exp 2 of 3”. The advice itself follows, and for some cards how many turns it takes from where you are. “Army crest” means the card carries the crest of your army.
+- **Renown Perks** lists what each Renown Lv unlocks. You hear your own Renown Lv and how much you need for the next, then the perk under the cursor. The level a perk belongs to is read when it changes, with “reached” if you already have it.
+- **Quest List** holds your main quests and the favors people asked of you. **3** and **4** change the kind of quest, and **1** and **2** move through the list. Quests you have finished say “Completed”. The favors also read their objective, location, deadline and reward.
+- **Calendar** opens on today, with the main quest, its location and its deadline. **3** and **4** move one day back or forward; after the last day it returns to today. Each day reads its date, how many turns away it is, and what happens on it, such as festivals, birthdays and events that make fishing or mining better. The day your main quest must be done by says “Main quest deadline”.
+- **Foresight** reads the advice for the next main battle, the same as at the perch.
+
+On a calendar day with events, press **R** to look at them one by one with **1** and **2** and hear what each one does, then **R** again to go back to the days. Press **Tab** on a later day to set a reminder there, or to remove it. You hear how many reminders you have left.
 
 ## Menus, shops and notifications
 
